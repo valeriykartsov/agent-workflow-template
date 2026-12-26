@@ -1,0 +1,22 @@
+# секреты
+.env
+.env.*
+*.key
+*.pem
+
+# артефакты
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+dist/
+build/
+
+# рабочие заметки
+.notes/
+scratch/
+*.tmp
+
+# IDE
+.idea/
+.vscode/
