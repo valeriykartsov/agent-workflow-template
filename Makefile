@@ -1,11 +1,11 @@
 .PHONY: install test check
 
 install:
-	@echo "TODO: опишите установку зависимостей"
+	@echo "Установка зависимостей проекта пока не настроена"
 # например: pip install -r requirements.txt
 
 test:
-	@echo "TODO: опишите запуск тестов"
+	@echo "Тесты проекта пока не настроены"
 # например: pytest -q
 
 check: test
